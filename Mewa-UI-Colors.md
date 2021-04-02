@@ -1,11 +1,16 @@
-Mewa makes use of colors to make the UI more intuitive.
-In the screenshot below we try to associate the green color to the output of a node, showing the green color shown in the header of the output window and, also, in the node's output button.
-The blue color is associated with the node's parameters. The blue color is used in the output toolbar and node parameters window.
+Mewa makes use of UI colors to provide intuitive information about the current workflow.
 
-Color values shown in the image below are the RGB 0 to 255 values.
+The screenshot below shows the output-window on the left side and the node-graph on the right side.
 
 ![Mewa Color Design](http://www.mewatools.com/design/MewaColorDesign.jpg)
 
-A possible improvement could be the use of a vertical gradient in the window headers.
+The output-window shows, at its center, the output image of the 'doctor' node. The green button in the 'doctor' node is used to associate the node with the image shown in the output-window.
 
+The blue color is used to associate a node with its controls. The node's right button, when toggled, becomes blue showing the top-toolbar in the output-window, also blue.
 
+The use of these blue and green doesn't seem to look good.
+
+Improvement suggestions: 
+- use of a vertical color gradient in the window headers
+- use different colors of green and blue
+- use a contour line around the window headers
