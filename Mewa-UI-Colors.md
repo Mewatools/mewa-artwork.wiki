@@ -4,7 +4,7 @@ The screenshot below shows the output-window on the left side and the node-graph
 
 ![Mewa Color Design](http://www.mewatools.com/design/MewaColorDesign.jpg)
 
-The output-window shows, at its center, the output image of the 'doctor' node. The green button in the 'doctor' node is used to associate the node with the image shown in the output-window.
+The output-window shows, at its center, the output image of the _doctor_ node. The green button in the _doctor_ node is used to associate the node with the image shown in the output-window.
 
 The blue color is used to associate a node with its controls. The node's right button, when toggled, becomes blue showing the top-toolbar in the output-window, also blue.
 
